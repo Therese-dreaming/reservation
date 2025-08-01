@@ -1,0 +1,98 @@
+    .fc-event {
+      cursor: pointer;
+      border-radius: 4px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .fc-event:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .fc-day-today {
+      background-color: rgba(96, 165, 250, 0.1) !important;
+    }
+    .fc-header-toolbar {
+      margin-bottom: 1.5em !important;
+      padding: 0 1em !important;
+    }
+    .fc-button-primary {
+      background-color: #3b82f6 !important;
+      border-color: #3b82f6 !important;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+      font-weight: 500 !important;
+    }
+    .fc-button-primary:hover {
+      background-color: #2563eb !important;
+      border-color: #2563eb !important;
+      transform: translateY(-1px);
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+    }
+    /* Additional styles for simpler calendar */
+    .fc-timegrid-slot {
+      height: 2.5em !important;
+    }
+    .fc-col-header-cell {
+      background-color: #f9fafb;
+      padding: 8px 0 !important;
+      font-weight: 600 !important;
+    }
+    .fc-day-sat, .fc-day-sun {
+      background-color: #f8fafc !important;
+    }
+    .fc-event-title {
+      font-weight: 500;
+      padding: 2px 4px !important;
+    }
+    .fc-event-time {
+      font-weight: 400;
+      font-size: 0.85em;
+    }
+    /* Color categories for different reservation types */
+    .reservation-academic {
+      background-color: #d1fae5 !important;
+      border-color: #10b981 !important;
+      color: #065f46 !important;
+    }
+    .reservation-event {
+      background-color: #fee2e2 !important;
+      border-color: #ef4444 !important;
+      color: #991b1b !important;
+    }
+    .reservation-meeting {
+      background-color: #e0e7ff !important;
+      border-color: #6366f1 !important;
+      color: #3730a3 !important;
+    }
+    .reservation-other {
+      background-color: #fef3c7 !important;
+      border-color: #f59e0b !important;
+      color: #92400e !important;
+    }
+    /* Style for unclickable dates */
+    .fc-day-disabled {
+      background-color: #e5e7eb !important;
+      opacity: 0.6 !important;
+      cursor: not-allowed !important;
+    }
+    /* Calendar legend */
+    .calendar-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      padding: 8px 12px;
+      background-color: #f9fafb;
+      border-radius: 6px;
+      border: 1px solid #e5e7eb;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      font-size: 0.8rem;
+    }
+    .legend-color {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-right: 5px;
+    }
